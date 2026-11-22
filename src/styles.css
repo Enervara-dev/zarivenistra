@@ -962,8 +962,14 @@ html[data-nav="dark"] .nav::before {
   gap: 20px 32px;
 }
 .closing__mail {
+  display: grid;
+  gap: 2px;
   color: var(--graphite);
   font-size: 15px;
+}
+.closing__mail a:hover,
+.footer__address a:hover {
+  color: var(--teal);
 }
 .footer {
   border-top: 1px solid var(--hair);
@@ -971,7 +977,7 @@ html[data-nav="dark"] .nav::before {
 }
 .footer__grid {
   display: grid;
-  grid-template-columns: 1.6fr 1fr 1fr;
+  grid-template-columns: 1.2fr 0.8fr 0.8fr 1.5fr;
   gap: 40px;
 }
 .footer__brand {
@@ -991,6 +997,24 @@ html[data-nav="dark"] .nav::before {
   font-weight: 500;
   color: var(--graphite);
   margin-bottom: 16px;
+}
+.footer__address {
+  display: grid;
+  gap: 8px;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--graphite);
+  max-width: 34ch;
+}
+.footer__address strong {
+  color: var(--charcoal);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+.footer__address a {
+  transition: color 0.3s;
 }
 .footer li {
   margin-bottom: 10px;
