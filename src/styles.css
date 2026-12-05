@@ -238,9 +238,17 @@ html[data-nav="dark"] .nav::before {
   background: color-mix(in srgb, var(--charcoal) 50%, transparent);
 }
 .nav__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.32em;
+}
+.nav__logo {
+  height: 22px;
+  width: auto;
+  display: block;
 }
 .nav__links {
   display: flex;
@@ -981,9 +989,17 @@ html[data-nav="dark"] .nav::before {
   gap: 40px;
 }
 .footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-weight: 600;
   letter-spacing: 0.32em;
   font-size: 13px;
+}
+.footer__logo {
+  height: 24px;
+  width: auto;
+  display: block;
 }
 .footer__line {
   margin-top: 14px;

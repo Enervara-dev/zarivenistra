@@ -23,6 +23,7 @@ export function Nav() {
   return (
     <header className={`nav ${open ? "is-open" : ""}`}>
       <a className="nav__brand" href="#top" onClick={() => setOpen(false)} aria-label="Zarivenistra, back to top">
+        <img className="nav__logo" src="/zarivenistra-icon.png" alt="" aria-hidden="true" />
         ZARIVENISTRA
       </a>
       <nav className="nav__links" aria-label="Primary">

@@ -26,7 +26,10 @@ export function Closing() {
       <footer className="footer">
         <div className="wrap footer__grid">
           <div>
-            <p className="footer__brand">ZARIVENISTRA</p>
+            <p className="footer__brand">
+              <img className="footer__logo" src="/zarivenistra-icon.png" alt="" aria-hidden="true" />
+              ZARIVENISTRA
+            </p>
             <p className="footer__line">Building a more connected future of healthcare.</p>
           </div>
           <nav aria-label="Footer">
